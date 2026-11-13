@@ -2,7 +2,7 @@
   "$schema": "../../setup/status.schema.json",
   "client": "atelier",
   "name": "Atelier del Gelato",
-  "approver": "Menelaos Koulouris",
+  "approver": "Menelaos Koulouris; Vera (surname to confirm)",
   "account_manager": "Menelaos Koulouris",
   "proposal": {
     "version": 0,
